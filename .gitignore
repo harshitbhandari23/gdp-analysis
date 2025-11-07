@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Plotly HTML outputs
+gdp/*
+gdpwithrespectto80/*
+gdp_growth/*
+*.html
+
+# Logs
+*.log
+
+# CSV backups
+*.csv
